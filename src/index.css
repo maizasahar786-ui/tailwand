@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* ── Global base ─────────────────────────────────────────── */
+:root {
+  @apply bg-gray-300 text-gray-900;
+}
+
+.dark {
+  @apply bg-gray-900 text-white;
+}
+
+body {
+  @apply font-sans;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Float animations ────────────────────────────────────── */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes floatSlow {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float        { animation: float     2.5s ease-in-out         infinite; }
+.animate-float-slow   { animation: floatSlow 3s   ease-in-out         infinite; }
+.animate-float-slow-2 { animation: floatSlow 3s   ease-in-out 0.4s   infinite; }
+.animate-float-slow-3 { animation: floatSlow 3s   ease-in-out 0.8s   infinite; }
+.animate-float-slow-4 { animation: floatSlow 3s   ease-in-out 1.2s   infinite; }
