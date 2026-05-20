@@ -28,7 +28,7 @@ export default function Cart() {
   }
 
   return (
-    <main className="min-h-screen py-10 px-4 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <main className="flex-1 py-10 px-4">
       <div className="max-w-4xl mx-auto">
 
         {/* Header */}
