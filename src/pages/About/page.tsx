@@ -47,12 +47,22 @@ const values = [
 export default function About() {
   return (
     <main>
-      {/* Hero */}
-      <section className="bg-gradient-to-br from-blue-900 to-blue-950 text-white py-20 px-6 text-center">
-        <h1 className="text-4xl md:text-5xl font-bold mb-4">About HireHub</h1>
-        <p className="text-blue-100 text-lg max-w-2xl mx-auto">
-          We're on a mission to connect talented professionals with the companies that need them most — making hiring faster, smarter, and more human.
-        </p>
+      {/* Hero Banner */}
+      <section
+        className="flex flex-col items-center justify-center text-center py-24 px-6 text-white relative"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1400&auto=format&fit=crop&q=80')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-950/70" />
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">About HireHub</h1>
+          <p className="text-blue-100 text-lg max-w-2xl mx-auto">
+            We're on a mission to connect talented professionals with the companies that need them most — making hiring faster, smarter, and more human.
+          </p>
+        </div>
       </section>
 
       <div className="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-16">

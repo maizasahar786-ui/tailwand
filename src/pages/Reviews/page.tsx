@@ -88,12 +88,22 @@ export default function Reviews() {
   return (
     <main className="min-h-screen bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
 
-      {/* Hero */}
-      <section className="bg-gradient-to-br from-blue-900 to-blue-950 text-white py-16 px-6 text-center">
-        <h1 className="text-4xl font-bold mb-3">What Our Users Say</h1>
-        <p className="text-blue-100 text-lg max-w-xl mx-auto">
-          Real stories from real professionals who found their dream jobs through HireHub.
-        </p>
+      {/* Hero Banner */}
+      <section
+        className="flex flex-col items-center justify-center text-center py-20 px-6 text-white relative"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1400&auto=format&fit=crop&q=80')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-950/70" />
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">What Our Users Say</h1>
+          <p className="text-blue-100 text-lg max-w-xl mx-auto">
+            Real stories from real professionals who found their dream jobs through HireHub.
+          </p>
+        </div>
       </section>
 
       <div className="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-12">

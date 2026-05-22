@@ -28,17 +28,33 @@ export default function Cart() {
   }
 
   return (
-    <main className="flex-1 py-10 px-4">
+    <>
+      {/* Hero Banner */}
+      <section
+        className="flex flex-col items-center justify-center text-center py-20 px-6 text-white relative"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1400&auto=format&fit=crop&q=80')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-950/70" />
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">🔖 Saved Jobs</h1>
+          <p className="text-blue-100 text-lg max-w-xl mx-auto">
+            Jobs you've bookmarked — ready to apply whenever you are.
+          </p>
+        </div>
+      </section>
+
+      <main className="flex-1 py-10 px-4">
       <div className="max-w-4xl mx-auto">
 
-        {/* Header */}
+        {/* Sub-header */}
         <div className="flex items-center justify-between flex-wrap gap-3 mb-8">
-          <div>
-            <h1 className="text-2xl font-bold text-gray-800 dark:text-white">🔖 Saved Jobs</h1>
-            <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">
-              {jobs.length} job{jobs.length !== 1 ? 's' : ''} saved
-            </p>
-          </div>
+          <p className="text-gray-500 dark:text-gray-400 text-sm">
+            {jobs.length} job{jobs.length !== 1 ? 's' : ''} saved
+          </p>
           <Link to="/services">
             <button className="px-4 py-2 text-sm font-semibold bg-blue-900 dark:bg-blue-600 text-white rounded-xl hover:bg-blue-950 dark:hover:bg-blue-700 transition-colors cursor-pointer">
               Browse More Jobs
@@ -114,5 +130,6 @@ export default function Cart() {
         )}
       </div>
     </main>
+    </>
   )
 }

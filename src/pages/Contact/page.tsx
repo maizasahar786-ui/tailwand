@@ -41,12 +41,22 @@ export default function Contact() {
 
   return (
     <>
-      {/* services-hero */}
-      <section className="flex flex-col items-center justify-center text-center py-16 px-6 bg-gradient-to-br from-blue-900 to-blue-950 text-white">
-        <h1 className="text-4xl font-bold text-white mb-3">Contact Us</h1>
-        <p className="text-blue-100 text-lg max-w-xl mx-auto">
-          Have a question or need help? Our team is here for you 24/7.
-        </p>
+      {/* Hero Banner */}
+      <section
+        className="flex flex-col items-center justify-center text-center py-20 px-6 text-white relative"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1400&auto=format&fit=crop&q=80')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-950/70" />
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
+          <p className="text-blue-100 text-lg max-w-xl mx-auto">
+            Have a question or need help? Our team is here for you 24/7.
+          </p>
+        </div>
       </section>
 
       {/* page-content */}

@@ -16,19 +16,27 @@ const savedJobs = [
 
 export default function Dashboard() {
   return (
-    /* page-content equivalent: py-9 px-6 max-w-6xl */
-    <main className="flex-1 py-9 px-6 max-w-6xl w-full mx-auto">
+    <>
+      {/* Hero Banner */}
+      <section
+        className="flex flex-col items-center justify-center text-center py-16 px-6 text-white relative"
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1400&auto=format&fit=crop&q=80')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-blue-950/75" />
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-3">👋 Welcome back, John Doe</h1>
+          <p className="text-blue-100 text-lg max-w-xl mx-auto">
+            Track your applications, browse new jobs, and manage your career — all in one place.
+          </p>
+        </div>
+      </section>
 
-      {/* section-header */}
-      <div className="flex items-center justify-between flex-wrap gap-2 mb-6">
-        <h2 className="text-2xl font-bold text-gray-800 dark:text-white m-0">👋 Welcome back, John Doe</h2>
-        <Link to="/services">
-          {/* sm-button */}
-          <button className="px-4 py-1.5 text-sm font-semibold bg-blue-900 dark:bg-blue-600 text-white rounded-xl hover:bg-blue-950 dark:hover:bg-blue-700 transition-colors cursor-pointer">
-            Browse New Jobs
-          </button>
-        </Link>
-      </div>
+      {/* page-content equivalent: py-9 px-6 max-w-6xl */}
+      <main className="flex-1 py-9 px-6 max-w-6xl w-full mx-auto">
 
       {/* dashboard-wrapper: sidebar + main */}
       <div className="flex flex-col lg:flex-row gap-6">
@@ -167,5 +175,6 @@ export default function Dashboard() {
         </div>
       </div>
     </main>
+    </>
   )
 }
